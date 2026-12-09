@@ -5,21 +5,21 @@ class Opsdrop < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.1/opsdrop-darwin-arm64"
-      sha256 "2f3c5afd9c6cfd48af2b3ab47c3b81c4b546c35a2039c0b962ea1997fe701ec6"
+      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.2/opsdrop-darwin-arm64"
+      sha256 "9f7a5678bab5939a7933ad7f503a15b069f2d28af0b6f080a2adf52a56c96cb5"
     else
-      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.1/opsdrop-darwin-amd64"
-      sha256 "a1456fcec591e65ab722de6571b358149b27b5398438c0cb75f7443d1df64585"
+      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.2/opsdrop-darwin-amd64"
+      sha256 "458966b29972756ab4b0d46e516ad77b825beb5834b2e7b65edfdf9880c1eb2e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.1/opsdrop-linux-arm64"
-      sha256 "c6941da9e3d3b7fd148ce81505cb2afae7d01910879a7af1b15609e03e826c1d"
+      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.2/opsdrop-linux-arm64"
+      sha256 "1b577d4d1f6da68ace01c3a55f48a07b61c31ba2c0598426b037ad11837984d9"
     else
-      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.1/opsdrop-linux-amd64"
-      sha256 "a424fa8ef59874dab5ca3f1ccc813d3d5bdfd6be534c4e1bd30abec6699b85a4"
+      url "https://github.com/hemp0r/opsdrop/releases/download/v1.1.2/opsdrop-linux-amd64"
+      sha256 "cf10c8824c2f616dee9e38f18f0aae0b81d4bb587d8de4e97953c4224beccaf1"
     end
   end
 
